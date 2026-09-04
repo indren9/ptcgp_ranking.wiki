@@ -9,8 +9,8 @@ freshness, immutable raw reuse, and HTTP response caching.
 | --- | --- |
 | `/tournaments` discovery | Always fresh |
 | `NEW` | Fresh details, standings, and pairings |
-| `RECENT <72h` | Fresh details, standings, and pairings |
-| `STABLE >=72h` with validated immutable raw | Raw reuse permitted |
+| `RECENT` with age $< 72\,\mathrm{h}$ | Fresh details, standings, and pairings |
+| `STABLE` with age $\ge 72\,\mathrm{h}$ and validated immutable raw | Raw reuse permitted |
 
 Missing or unparseable discovery dates receive conservative fresh handling.
 

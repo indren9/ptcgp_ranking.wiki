@@ -11,14 +11,23 @@ MARS combines two complementary signals:
 
 The public composite is:
 
-```text
-z_comp = alpha * z(LB) + (1 - alpha) * z(BT)
-Score_% = 100 * Phi(z_comp)
-```
+$$
+z_{\mathrm{comp}}
+=
+\alpha\, z(\mathrm{LB})
++
+(1-\alpha)\, z(\mathrm{BT})
+$$
+
+$$
+\mathrm{Score}_{\%}
+=
+100\,\Phi\!\left(z_{\mathrm{comp}}\right)
+$$
 
 `Score_%` is percentile-like and is not a matchup win probability. The shipped
-profiles use `Z_PENALTY = 1.96`. The `MARSConfig` dataclass value `1.2` is only
-the fallback when instantiated without a shipped profile.
+profile parameter `Z_PENALTY` is set to $1.96$. The `MARSConfig` dataclass value
+$1.2$ is only the fallback when instantiated without a shipped profile.
 
 This Wiki page does not fork the method. Current code and shipped YAML are the
 authority; the repository's canonical explanation is

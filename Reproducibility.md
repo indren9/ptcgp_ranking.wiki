@@ -1,8 +1,6 @@
 # Reproducibility
 
-```text
-LIVE → immutable raw evidence → exact refs/hashes → OFFLINE deterministic replay
-```
+> LIVE → immutable raw evidence → exact refs/hashes → OFFLINE deterministic replay
 
 Reproducibility is an explicit evidence contract:
 
