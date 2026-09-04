@@ -11,19 +11,19 @@ MARS combines two complementary signals:
 
 The public composite is:
 
-$$
+```math
 z_{\mathrm{comp}}
 =
 \alpha\, z(\mathrm{LB})
 +
 (1-\alpha)\, z(\mathrm{BT})
-$$
+```
 
-$$
+```math
 \mathrm{Score}_{\%}
 =
 100\,\Phi\!\left(z_{\mathrm{comp}}\right)
-$$
+```
 
 `Score_%` is percentile-like and is not a matchup win probability. The shipped
 profile parameter `Z_PENALTY` is set to $1.96$. The `MARSConfig` dataclass value
